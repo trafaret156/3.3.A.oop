@@ -1,0 +1,48 @@
+﻿  UnitTest1.cpp
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(19,16): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(19,52): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(19,88): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(20,16): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(20,50): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(20,84): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(21,16): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(21,48): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(21,80): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(22,16): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(22,46): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(22,76): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(23,16): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(23,44): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\3.3.а.орр\3.3.а.орр\Money.cpp(23,66): warning C4244: '=': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\Vika\source\repos\3.3.а.орр\x64\Debug\UnitTest1.lib and object C:\Users\Vika\source\repos\3.3.а.орр\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\Vika\source\repos\3.3.а.орр\x64\Debug\UnitTest1.dll
